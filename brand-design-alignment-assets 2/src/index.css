@@ -1,0 +1,37 @@
+@import "@fontsource/onest/400.css";
+@import "@fontsource/onest/700.css";
+@import "@fontsource/onest/900.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Onest", system-ui, sans-serif;
+  --color-ink: #060606;
+  --color-muted: #6b6872;
+  --color-page: #f6f6f6;
+  --color-soft: #f4f4f6;
+  --shadow-card: 0 15px 25px rgb(0 0 0 / 0.03);
+}
+
+body { margin: 0; background: #2c2c2c; color: #060606; font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; transition: transform .12s, opacity .12s; }
+button:active { transform: scale(.97); }
+input, textarea { outline: none; font-family: inherit; }
+input:focus-visible, textarea:focus-visible { box-shadow: 0 0 0 1px #b69cff; }
+::placeholder { color: #a7a3a8; }
+.noscroll { scrollbar-width: none; }
+.noscroll::-webkit-scrollbar { display: none; }
+
+.grad-border {
+  border: 2px solid transparent;
+  background: linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(52deg, #b69cff 0%, #9fb5ff 25%, #ff78a8 75%, #ffad8a 85%, #ffe06a 100%) border-box;
+}
+.grad-text {
+  background: linear-gradient(90deg, #ffc738, #ffad8a 30%, #ff78a8 60%, #b69cff);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+@keyframes sheet { from { transform: translateY(100%); } }
+@keyframes fade { from { opacity: 0; } }
+.anim-sheet { animation: sheet .28s ease-out; }
+.anim-fade { animation: fade .2s; }
